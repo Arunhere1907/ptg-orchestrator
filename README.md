@@ -201,8 +201,6 @@ ptg-orchestrator/
 ## Author
 
 **Arun** · IIIT Vadodara · B.Tech CSE (AI/ML) · Batch 2025–2029  
-Built for India RUNS Hackathon 2026 · Challenge 1
-
 ---
 
 ## License
